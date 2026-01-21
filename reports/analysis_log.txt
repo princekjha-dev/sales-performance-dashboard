@@ -1,0 +1,77 @@
+Loading data...
+Data shape: (9994, 21)
+Columns: ['ï»¿Row ID', 'Order ID', 'Order Date', 'Ship Date', 'Ship Mode', 'Customer ID', 'Customer Name', 'Segment', 'Country', 'City', 'State', 'Postal Code', 'Region', 'Product ID', 'Category', 'Sub-Category', 'Product Name', 'Sales', 'Quantity', 'Discount', 'Profit']
+
+--- Sales Trends ---
+Top 5 Months by Sales:
+Month
+2016-02    43298.735
+2017-02    36988.456
+2017-01    31839.912
+2017-03    26899.473
+2017-08    26823.690
+Freq: M, Name: Sales, dtype: float64
+
+Yearly Sales:
+Year
+2014.0    178906.6897
+2015.0    164213.4847
+2016.0    271489.8529
+2017.0    273307.2843
+Name: Sales, dtype: float64
+
+--- Product Performance ---
+Top 5 Products by Sales:
+                                          Product Name  ...  Quantity
+404              Canon imageCLASS 2200 Advanced Copier  ...        20
+650  Fellowes PB500 Electric Punch Plastic Comb Bin...  ...        31
+444  Cisco TelePresence System EX90 Videoconferenci...  ...         6
+786       HON 5400 Series Task Chairs for Big and Tall  ...        39
+686         GBC DocuBind TL300 Electric Binding System  ...        37
+
+[5 rows x 4 columns]
+
+Bottom 5 Products by Profit:
+                                          Product Name  ...  Quantity
+475          Cubify CubeX 3D Printer Double Head Print  ...         9
+985          Lexmark MX611dhe Monochrome Laser Printer  ...        18
+476          Cubify CubeX 3D Printer Triple Head Print  ...         4
+425  Chromcraft Bull-Nose Wood Oval Conference Tabl...  ...        27
+376  Bush Advantage Collection Racetrack Conference...  ...        33
+
+[5 rows x 4 columns]
+
+--- Customer Segmentation ---
+Customer Summary (Desc):
+        Frequency  ...      Recency
+count  793.000000  ...   738.000000
+mean     6.316520  ...   369.004065
+min      1.000000  ...     0.000000
+25%      5.000000  ...    98.000000
+50%      6.000000  ...   275.000000
+75%      8.000000  ...   518.750000
+max     17.000000  ...  1439.000000
+std      2.550885  ...   348.734528
+
+[8 rows x 4 columns]
+
+Top 5 Customers by CLV (Monetary):
+             Frequency  ...  Recency
+Customer ID             ...         
+SM-20320             5  ...      1.0
+TC-20980             5  ...    670.0
+RB-19360             6  ...    707.0
+TA-21385             4  ...    251.0
+AB-10105            10  ...    219.0
+
+[5 rows x 4 columns]
+
+--- Regional Performance ---
+               Sales  ...  Order ID
+Region                ...          
+West     725457.8245  ...      1611
+East     678781.2400  ...      1401
+Central  501239.8908  ...      1175
+South    391721.9050  ...       822
+
+[4 rows x 3 columns]

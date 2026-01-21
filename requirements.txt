@@ -1,0 +1,23 @@
+﻿# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Jupyter & Notebooks
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+
+# Excel & File Formats
+openpyxl>=3.9.0
+
+# Environment & Config
+python-dotenv>=0.21.0
+
+# SQL & Database
+sqlalchemy>=2.0.0
+pyodbc>=4.0.0
+
+# Power BI & Visualization
+pyvis>=0.1.8
+plotly>=5.12.0
